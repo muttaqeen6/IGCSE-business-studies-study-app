@@ -1,4 +1,5 @@
 # Business HQ
+<img width="1900" height="866" alt="image" src="https://github.com/user-attachments/assets/07da1c97-d5db-4d8a-8e4e-df70ff12bd90" />
 
 A private study app for Cambridge IGCSE Business 0264, May/June 2027. It runs on
 your own computer. There is no account and no server, and it needs no internet
